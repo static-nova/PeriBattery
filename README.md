@@ -1,6 +1,6 @@
 # WirelessBattery-ZH
 
-Windows 无线外设电量显示器，基于 [Wireless Battery](https://github.com/artnway/WirelessBatteryRings) 的 GPLv3 版本制作的中文本地化与界面增强构建。
+WirelessBattery-ZH 是一款 Windows 无线外设电量显示工具，常驻系统托盘，随时查看鼠标、键盘、耳机等无线设备的剩余电量。它提供全中文托盘菜单与 Fluent 风格面板，并可在任务栏显示电量小组件，百分比与电量条一目了然；支持设备管理、隐藏休眠/离线设备、自定义刷新间隔、低电量提醒与随 Windows 启动，轻量免安装，解压即可使用。
 
 保留原程序的外设电量读取、托盘图标、低电量提醒和开机启动逻辑；重做了中文托盘菜单与 Fluent 风格面板，并为 Windows 11 任务栏增加设备电量小组件。
 
