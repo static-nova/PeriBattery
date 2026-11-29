@@ -1,4 +1,4 @@
-# Wireless Battery 中文增强版
+# WirelessBattery-ZH 中文增强版
 
 Windows 无线外设电量显示器，基于 [Wireless Battery](https://github.com/artnway/WirelessBatteryRings) 的 GPLv3 版本制作的中文本地化与界面增强构建。
 
@@ -31,9 +31,9 @@ Windows 无线外设电量显示器，基于 [Wireless Battery](https://github.c
 
 ## 快速开始
 
-1. 下载本仓库的 `WirelessBattery_zh.exe` 和 `headsetcontrol.exe`。
+1. 下载本仓库的 `WirelessBattery-ZH.exe` 和 `headsetcontrol.exe`。
 2. 把两个文件放在同一个文件夹。
-3. 双击 `WirelessBattery_zh.exe`。
+3. 双击 `WirelessBattery-ZH.exe`。
 4. 程序会驻留托盘；点击托盘图标打开面板，或点击任务栏小组件。
 
 `headsetcontrol.exe` 用于补充识别部分耳机；缺少它时程序仍可运行，但耳机类设备支持会减少。
@@ -43,8 +43,8 @@ Windows 无线外设电量显示器，基于 [Wireless Battery](https://github.c
 ## 命令行
 
 ```text
-WirelessBattery_zh.exe --list    # 列出设备与电量后退出
-WirelessBattery_zh.exe --dump    # 输出 HID 集合与设备信息，便于排查
+WirelessBattery-ZH.exe --list    # 列出设备与电量后退出
+WirelessBattery-ZH.exe --dump    # 输出 HID 集合与设备信息，便于排查
 ```
 
 ## 支持设备
@@ -68,7 +68,7 @@ WirelessBattery_zh.exe --dump    # 输出 HID 集合与设备信息，便于排�
 
 | 文件 | 作用 |
 | --- | --- |
-| `WirelessBattery_zh.exe` | 中文增强版主程序 |
+| `WirelessBattery-ZH.exe` | 中文增强版主程序 |
 | `headsetcontrol.exe` | HeadsetControl 4.3.0，耳机电量补充读取 |
 | `LICENSE.txt` | GNU GPL v3.0 |
 | `THIRD_PARTY_NOTICES.txt` | 第三方组件与许可证说明 |
@@ -78,7 +78,7 @@ WirelessBattery_zh.exe --dump    # 输出 HID 集合与设备信息，便于排�
 ## 校验值
 
 ```text
-6CE6854F1B2F20D8ADC24D76DA1CEAA262B73BB46893EC4A046478D84A12CCE9  WirelessBattery_zh.exe
+6CE6854F1B2F20D8ADC24D76DA1CEAA262B73BB46893EC4A046478D84A12CCE9  WirelessBattery-ZH.exe
 E371DA043710DDB8FC70AF77F2CCAD1CD03F8C6F49BA423E08764AD7A94A3C40  headsetcontrol.exe
 ```
 
