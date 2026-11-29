@@ -2,10 +2,6 @@
 
 WirelessBattery-ZH 是一款 Windows 无线外设电量显示工具，常驻系统托盘，随时查看鼠标、键盘、耳机等无线设备的剩余电量。它提供全中文托盘菜单与 Fluent 风格面板，并可在任务栏显示电量小组件，百分比与电量条一目了然；支持设备管理、隐藏休眠/离线设备、自定义刷新间隔、低电量提醒与随 Windows 启动，轻量免安装，解压即可使用。
 
-保留原程序的外设电量读取、托盘图标、低电量提醒和开机启动逻辑；重做了中文托盘菜单与 Fluent 风格面板，并为 Windows 11 任务栏增加设备电量小组件。
-
-> 本项目是非官方个人构建，不是上游作者发布的版本。
-
 ## 界面展示
 
 <p align="center">
@@ -49,7 +45,7 @@ WirelessBattery-ZH.exe --dump    # 输出 HID 集合与设备信息，便于排�
 
 ## 支持设备
 
-设备协议与识别逻辑来自上游项目，支持范围包括（取决于设备固件与连接方式）：
+支持范围包括（取决于设备固件与连接方式）：
 
 - ASUS ROG：Azoth、Pelta、Strix Scope II、Keris、Harpe、Gladius、Omni Receiver 等
 - Razer：Viper、DeathAdder、BlackShark 等无线设备
@@ -58,11 +54,6 @@ WirelessBattery-ZH.exe --dump    # 输出 HID 集合与设备信息，便于排�
 - Xbox / DualSense / DualShock 手柄
 - 标准 HID 电池、Windows 蓝牙电量
 - HeadsetControl 支持的耳机
-
-具体协议、限制和未支持型号请参考上游文档：
-
-- [artnway/WirelessBatteryRings](https://github.com/artnway/WirelessBatteryRings)
-- [HeadsetControl](https://github.com/Sapd/HeadsetControl)
 
 ## 文件说明
 
@@ -88,21 +79,6 @@ E371DA043710DDB8FC70AF77F2CCAD1CD03F8C6F49BA423E08764AD7A94A3C40  headsetcontrol
 - 任务栏小组件按主显示器任务栏定位，支持 100%–200% DPI
 - 设置保存在 `HKCU\Software\WirelessBattery`
 - 不修改设备固件、不安装驱动、不写入外设
-
-## 构建与来源
-
-本仓库主要提供可运行的便携二进制。界面显示逻辑在原生程序中完成，包含中文本地化、Fluent 自绘菜单、任务栏小组件和点击桌面关闭补丁。
-
-上游项目与许可证：
-
-- **Wireless Battery / WirelessBatteryRings**：GPL-3.0-or-later  
-  <https://github.com/artnway/WirelessBatteryRings>
-- **原始 Wireless Battery v1.0.4**：作者 krisgfx9 及贡献者  
-  上游镜像：<https://github.com/notjiccu/wireless-device-battery-monitor/tree/v1.0.4>
-- **HeadsetControl 4.3.0**：GPL-3.0  
-  <https://github.com/Sapd/HeadsetControl/releases/tag/4.3.0>
-
-如需对应源代码或复现构建，请优先参考上述上游仓库的 `src/`、`Makefile` 与发布说明。
 
 ## 许可证
 
