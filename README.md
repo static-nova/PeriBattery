@@ -29,7 +29,7 @@ WirelessBattery-ZH 是一款专为 Windows 打造的无线外设电量管理工�
 
 | 安装包 | 适用系统 | 说明 |
 | --- | --- | --- |
-| `WirelessBattery-ZH-Setup-v1.0.1-x64.exe` | Windows 10 / Windows 11（x64） | 安装到 `C:\Program Files\WirelessBattery-ZH` |
+| `WirelessBattery-ZH-Setup-v1.0.1-x64.exe` | Windows 10 / Windows 11（x64） | 标准安装，含开始菜单程序组与卸载项 |
 | `WirelessBattery-ZH-Setup-v1.0.1-arm64.exe` | Windows 11 on ARM（ARM64） | 同样的安装流程，面向 ARM64 设备 |
 
 目前没有原生 ARM64 构建，ARM 设备上由系统内置的 x64 仿真运行。
