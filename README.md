@@ -10,6 +10,7 @@ Windows 无线外设电量显示器，基于 [Wireless Battery](https://github.c
 
 <p align="center">
   <img src="panel.png" width="300" alt="Fluent 托盘面板">
+  <img src="menu.png" width="300" alt="设备管理菜单">
 </p>
 
 <p align="center">
@@ -72,7 +73,7 @@ WirelessBattery_zh.exe --dump    # 输出 HID 集合与设备信息，便于排�
 | `LICENSE.txt` | GNU GPL v3.0 |
 | `THIRD_PARTY_NOTICES.txt` | 第三方组件与许可证说明 |
 | `SHA256SUMS.txt` | 发布文件校验值 |
-| `panel.png`、`widget.png` | 界面展示图 |
+| `panel.png`、`menu.png`、`widget.png` | 界面展示图 |
 
 ## 校验值
 
