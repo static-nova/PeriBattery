@@ -29,8 +29,8 @@ WirelessBattery-ZH 是一款 Windows 无线外设电量显示工具，常驻系�
 
 | 安装包 | 适用系统 | 说明 |
 | --- | --- | --- |
-| `WirelessBattery-ZH-Setup-v1.0.0-x64.exe` | Windows 10 / Windows 11（x64） | 安装到 `C:\Program Files\WirelessBattery-ZH` |
-| `WirelessBattery-ZH-Setup-v1.0.0-arm64.exe` | Windows 11 on ARM（ARM64） | 同样的安装流程，面向 ARM64 设备 |
+| `WirelessBattery-ZH-Setup-v1.0.1-x64.exe` | Windows 10 / Windows 11（x64） | 安装到 `C:\Program Files\WirelessBattery-ZH` |
+| `WirelessBattery-ZH-Setup-v1.0.1-arm64.exe` | Windows 11 on ARM（ARM64） | 同样的安装流程，面向 ARM64 设备 |
 
 两个安装包安装的是同一套 x64 二进制：程序目前没有原生 ARM64 构建，在 Windows 11 on ARM 上由系统内置的 x64 仿真运行。
 
@@ -46,7 +46,7 @@ WirelessBattery-ZH 是一款 Windows 无线外设电量显示工具，常驻系�
 静默安装与卸载（`/D=` 必须是最后一个参数，路径不加引号）：
 
 ```text
-WirelessBattery-ZH-Setup-v1.0.0-x64.exe /S /D=C:\Program Files\WirelessBattery-ZH
+WirelessBattery-ZH-Setup-v1.0.1-x64.exe /S /D=C:\Program Files\WirelessBattery-ZH
 "C:\Program Files\WirelessBattery-ZH\uninstall.exe" /S
 ```
 
@@ -84,8 +84,8 @@ WirelessBattery-ZH.exe --dump    # 输出 HID 集合与设备信息，便于排�
 
 | 文件 | 作用 |
 | --- | --- |
-| `WirelessBattery-ZH-Setup-v1.0.0-x64.exe` | 安装包，Windows 10 / 11 x64 |
-| `WirelessBattery-ZH-Setup-v1.0.0-arm64.exe` | 安装包，Windows 11 on ARM（ARM64） |
+| `WirelessBattery-ZH-Setup-v1.0.1-x64.exe` | 安装包，Windows 10 / 11 x64 |
+| `WirelessBattery-ZH-Setup-v1.0.1-arm64.exe` | 安装包，Windows 11 on ARM（ARM64） |
 | `WirelessBattery-ZH.exe` | 主程序 |
 | `headsetcontrol.exe` | HeadsetControl 4.3.0，耳机电量补充读取 |
 | `LICENSE.txt` | GNU GPL v3.0 |
@@ -98,9 +98,9 @@ WirelessBattery-ZH.exe --dump    # 输出 HID 集合与设备信息，便于排�
 ## 校验值
 
 ```text
-14A85D81A9056F317EA84E8F88903FB62225CD44809138E471C1FC77A86D1B4F  WirelessBattery-ZH-Setup-v1.0.0-x64.exe
-9B2E3AAD117FF60E19819102E29F8B814ACEDDE4B9B7AEEEF17D433E00F21758  WirelessBattery-ZH-Setup-v1.0.0-arm64.exe
-6CE6854F1B2F20D8ADC24D76DA1CEAA262B73BB46893EC4A046478D84A12CCE9  WirelessBattery-ZH.exe
+E9B492D2F1F42F8E588F32770DE85FE4E429FF34EB0912417AF34A36D8F52047  WirelessBattery-ZH-Setup-v1.0.1-x64.exe
+862EC8ED4320C9A3AF8AA58661814F8351461C0CAC834BB712100CDF4CFACFDD  WirelessBattery-ZH-Setup-v1.0.1-arm64.exe
+5BAD67DA3F64714C42821494B504215D0F98730CBDD3A80F5D1EA14998E96116  WirelessBattery-ZH.exe
 E371DA043710DDB8FC70AF77F2CCAD1CD03F8C6F49BA423E08764AD7A94A3C40  headsetcontrol.exe
 ```
 
@@ -131,3 +131,4 @@ pwsh -File installer\build-installer.ps1 -Makensis 'C:\tools\nsis-3.11\makensis.
 
 本项目遵循 GNU General Public License v3.0，详见 `LICENSE.txt`。  
 第三方组件许可见 `THIRD_PARTY_NOTICES.txt`。
+
