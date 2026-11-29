@@ -17,7 +17,7 @@ Unicode true
   !define ARCH "x64"
 !endif
 !ifndef VERSION
-  !define VERSION "1.0.0"
+  !define VERSION "1.0.1"
 !endif
 !ifndef SRCDIR
   !define SRCDIR "${__FILEDIR__}\.."
@@ -56,7 +56,7 @@ SetCompressor /SOLID lzma
 SetCompressorDictSize 32
 BrandingText "${PRODUCT_NAME} v${VERSION} · ${ARCH_LABEL} · ${PRODUCT_PUBLISHER}"
 
-VIProductVersion "1.0.0.0"
+VIProductVersion "${VERSION}.0"
 VIAddVersionKey /LANG=2052 "ProductName"     "${PRODUCT_NAME}"
 VIAddVersionKey /LANG=2052 "FileDescription" "${PRODUCT_NAME} ${VERSION} 安装程序（${ARCH_BUILDDESC}）"
 VIAddVersionKey /LANG=2052 "FileVersion"     "${VERSION}.0"
@@ -252,3 +252,5 @@ SectionEnd
   !insertmacro MUI_DESCRIPTION_TEXT ${SecApp}     "$(SEC_APP_D)"
   !insertmacro MUI_DESCRIPTION_TEXT ${SecDesktop} "$(SEC_DESK_D)"
 !insertmacro MUI_FUNCTION_DESCRIPTION_END
+
+
