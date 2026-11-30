@@ -44,7 +44,7 @@ Unicode true
 !define PRODUCT_EXE       "PeriBattery.exe"
 !define PRODUCT_PUBLISHER "static-nova"
 !define PRODUCT_URL       "https://github.com/static-nova/PeriBattery"
-!define UNINST_KEY        "Software\Microsoft\Windows\CurrentVersion\Uninstall\WirelessBattery-ZH"
+!define UNINST_KEY        "Software\Microsoft\Windows\CurrentVersion\Uninstall\PeriBattery"
 !define UNINST_EXE        "uninstall.exe"
 
 Name "${PRODUCT_NAME} ${VERSION} (${ARCH_LABEL})"
