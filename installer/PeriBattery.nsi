@@ -17,7 +17,7 @@ Unicode true
   !define ARCH "x64"
 !endif
 !ifndef VERSION
-  !define VERSION "1.0.1"
+  !define VERSION "1.0.0"
 !endif
 !ifndef SRCDIR
   !define SRCDIR "${__FILEDIR__}\.."
@@ -252,5 +252,6 @@ SectionEnd
   !insertmacro MUI_DESCRIPTION_TEXT ${SecApp}     "$(SEC_APP_D)"
   !insertmacro MUI_DESCRIPTION_TEXT ${SecDesktop} "$(SEC_DESK_D)"
 !insertmacro MUI_FUNCTION_DESCRIPTION_END
+
 
 
