@@ -15,7 +15,7 @@
 param(
     [string]$Makensis,
     [string]$StageDir,
-    [string]$Version = '1.0.1',
+    [string]$Version = '1.0.0',
     [string[]]$Arch = @('x64', 'arm64'),
     [switch]$SkipHash
 )
@@ -99,5 +99,6 @@ if (-not $SkipHash) {
         Write-Host ("{0}  {1}" -f $h, $f.Name)
     }
 }
+
 
 
