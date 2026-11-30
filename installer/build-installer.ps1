@@ -1,10 +1,10 @@
 <#
 .SYNOPSIS
-  构建 Wireless Battery ZH 的两个安装包（x64 / arm64）。
+  构建 PeriBattery 的两个安装包（x64 / arm64）。
 
 .DESCRIPTION
-  使用 NSIS 3.x 编译 installer\WirelessBattery-ZH.nsi，输出到 installer\dist。
-  载荷取自仓库根目录：WirelessBattery_zh.exe（安装时改名 WirelessBattery-ZH.exe）、
+  使用 NSIS 3.x 编译 installer\PeriBattery.nsi，输出到 installer\dist。
+  载荷取自仓库根目录：PeriBattery.exe（安装时改名 PeriBattery.exe）、
   headsetcontrol.exe、LICENSE.txt、THIRD_PARTY_NOTICES.txt。
 
 .EXAMPLE
@@ -57,7 +57,7 @@ Write-Host "version  = $Version"
 New-Item -ItemType Directory -Force -Path $outDir, $stageOut | Out-Null
 
 $payload = @(
-    (Join-Path $repoRoot 'WirelessBattery_zh.exe'),
+    (Join-Path $repoRoot 'PeriBattery.exe'),
     (Join-Path $repoRoot 'headsetcontrol.exe'),
     (Join-Path $repoRoot 'LICENSE.txt'),
     (Join-Path $repoRoot 'THIRD_PARTY_NOTICES.txt')
@@ -66,7 +66,7 @@ foreach ($f in $payload) {
     if (-not (Test-Path -LiteralPath $f)) { throw "缺少载荷文件：$f" }
 }
 
-$nsi = Join-Path $scriptDir 'WirelessBattery-ZH.nsi'
+$nsi = Join-Path $scriptDir 'PeriBattery.nsi'
 $built = @()
 
 foreach ($a in $Arch) {
@@ -77,7 +77,7 @@ foreach ($a in $Arch) {
     & $makensis -INPUTCHARSET UTF8 $defineArch $defineVer $defineOut $nsi
     if ($LASTEXITCODE -ne 0) { throw "makensis 失败（$a，exit=$LASTEXITCODE）" }
 
-    $name   = "WirelessBattery-ZH-Setup-v$Version-$a.exe"
+    $name   = "PeriBattery-Setup-v$Version-$a.exe"
     $staged = Join-Path $stageOut $name
     if (-not (Test-Path -LiteralPath $staged)) { throw "未生成安装包：$staged" }
 
