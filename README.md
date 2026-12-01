@@ -18,10 +18,38 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 - **全中文界面**：托盘菜单、面板、设备状态与低电量提醒均为中文显示。
 - **Fluent 托盘面板**：设备总数与最低电量一目了然，可立即刷新、打开电量控制面板、管理设备；面板打开后点击桌面空白处自动收起。
 - **任务栏电量小组件**：常驻任务栏，以图标、百分比和电量条呈现电量，充电、低电量、休眠/离线状态都有对应的视觉区分。
+- **小组件样式**：悬浮光晕条、冰晶玻璃胶囊、环形电量徽章、极简竖柱电表、液态实体电池、5 段能量格栅六种样式，托盘菜单里一键切换。
 - **设备管理**：查看每台设备的名称、连接方式、接收器与电量状态，可隐藏休眠或离线设备，保持列表清爽。
 - **刷新与提醒**：刷新间隔 10 / 30 / 60 / 120 秒可选；低电量提醒阈值 10% / 15% / 20% / 25%，也可关闭。
 - **开机自启**：随 Windows 登录启动，后台驻留托盘。
 - **纯本地运行**：不联网、不上传设备信息、无遥测。
+
+## 更新记录
+
+### v1.0.1
+
+界面
+
+- 控制中心更名为 **PeriBattery · Bento Control Center**，设备页与设置页重新排布，在线/休眠设备分开计数。
+- 新增 **小组件样式**：悬浮光晕条（默认）、冰晶玻璃胶囊、环形电量徽章、极简竖柱电表、液态实体电池、5 段能量格栅，托盘菜单直接切换。
+- 新增状态提示：`正在扫描设备电量…`、`智能省电运行中`、`无线连接`。
+
+性能与体验
+
+- **智能省电**：锁屏/休眠时自动暂停轮询，解锁秒级唤醒。
+- **零轮询缓存**：注册表变更事件驱动，消除 1 秒一次的无效查询。
+- **渲染加速**：字体族全局缓存，移除悬停时的冗余重绘。
+- **零点穿交互**：左键小组件全域直达面板，反应更快。
+- **透明适配**：实时采样任务栏亮度，自适应深浅壁纸。
+- **进程托管**：附属子进程随主程序退出自动回收。
+
+安装包
+
+- 安装包版本号同步为 1.0.1，安装内容、安装流程与卸载方式保持不变。
+
+### v1.0.0
+
+- 首个公开版本：托盘面板、任务栏电量小组件、设备管理、刷新间隔与低电量提醒、开机自启。
 
 ## 安装版（推荐）
 
@@ -29,8 +57,8 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 | 安装包 | 适用系统 | 说明 |
 | --- | --- | --- |
-| `PeriBattery-Setup-v1.0.0-x64.exe` | Windows 10 / Windows 11（x64） | 标准安装，含开始菜单程序组与卸载项 |
-| `PeriBattery-Setup-v1.0.0-arm64.exe` | Windows 11 on ARM（ARM64） | 同样的安装流程，面向 ARM64 设备 |
+| `PeriBattery-Setup-v1.0.1-x64.exe` | Windows 10 / Windows 11（x64） | 标准安装，含开始菜单程序组与卸载项 |
+| `PeriBattery-Setup-v1.0.1-arm64.exe` | Windows 11 on ARM（ARM64） | 同样的安装流程，面向 ARM64 设备 |
 
 目前没有原生 ARM64 构建，ARM 设备上由系统内置的 x64 仿真运行。
 
@@ -46,7 +74,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 静默安装与卸载（`/D=` 必须是最后一个参数，路径不加引号）：
 
 ```text
-PeriBattery-Setup-v1.0.0-x64.exe /S /D=C:\Program Files\PeriBattery
+PeriBattery-Setup-v1.0.1-x64.exe /S /D=C:\Program Files\PeriBattery
 "C:\Program Files\PeriBattery\uninstall.exe" /S
 ```
 
@@ -86,8 +114,8 @@ PeriBattery.exe --dump    # 输出 HID 集合与设备信息，便于排查
 
 | 文件 | 作用 |
 | --- | --- |
-| `PeriBattery-Setup-v1.0.0-x64.exe` | 安装包，Windows 10 / 11 x64 |
-| `PeriBattery-Setup-v1.0.0-arm64.exe` | 安装包，Windows 11 on ARM（ARM64） |
+| `PeriBattery-Setup-v1.0.1-x64.exe` | 安装包，Windows 10 / 11 x64 |
+| `PeriBattery-Setup-v1.0.1-arm64.exe` | 安装包，Windows 11 on ARM（ARM64） |
 | `PeriBattery.exe` | 主程序 |
 | `headsetcontrol.exe` | HeadsetControl 4.3.0，耳机电量补充读取 |
 | `LICENSE.txt` | GNU GPL v3.0 |
@@ -100,9 +128,9 @@ PeriBattery.exe --dump    # 输出 HID 集合与设备信息，便于排查
 ## 校验值
 
 ```text
-663C40E657D366F0B7E37DF84D2802098F6637024AC08E7F67A007E347A884E5  PeriBattery-Setup-v1.0.0-x64.exe
-7F6048AA786A2324ACE364BEDA53FD92480198A96BD9443CE3730ACFB48C1EF5  PeriBattery-Setup-v1.0.0-arm64.exe
-369AA93F3B4D5A40BDED9643102BEB766C40F76C07A53C5E20AC9C3CF95E816F  PeriBattery.exe
+3C0FB5159C69E4ADCE0095210F5AA97148802E9DB17C1DB6677F323017A2822C  PeriBattery-Setup-v1.0.1-x64.exe
+6E20CEA239DD9528241040D20886F4CE7EC989756A2C7E67907013EDEFA5D39D  PeriBattery-Setup-v1.0.1-arm64.exe
+ECE8ADC5E54833963AA61726C8596CE05D9886F93B22B76CFAC093C0D3438D27  PeriBattery.exe
 E371DA043710DDB8FC70AF77F2CCAD1CD03F8C6F49BA423E08764AD7A94A3C40  headsetcontrol.exe
 ```
 
@@ -133,7 +161,3 @@ pwsh -File installer\build-installer.ps1 -Makensis 'C:\tools\nsis-3.11\makensis.
 
 本项目遵循 GNU General Public License v3.0，详见 `LICENSE.txt`。  
 第三方组件许可见 `THIRD_PARTY_NOTICES.txt`。
-
-
-
-
