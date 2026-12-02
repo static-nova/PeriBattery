@@ -26,6 +26,17 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 ## 更新记录
 
+### v1.0.2
+
+设备状态
+
+- 新增 **已充满** 状态显示：电量满格时单独标注，不再和普通在线状态混在一起。
+- 新增 **-- 读取失败** 状态：电量读取失败时显示占位符并保留设备条目，不再静默消失。
+
+其他
+
+- 程序主模块与本地化补丁层同步更新，界面与交互和 v1.0.1 保持一致。
+- 安装包版本号同步为 1.0.2，安装内容、安装流程与卸载方式保持不变。
 ### v1.0.1
 
 界面
@@ -57,7 +68,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 | 安装包 | 适用系统 | 说明 |
 | --- | --- | --- |
-| `PeriBattery-Setup-v1.0.1-x64.exe` | Windows 10 / Windows 11（x64） | 标准安装，含开始菜单程序组与卸载项 |
+| `PeriBattery-Setup-v1.0.2-x64.exe` | Windows 10 / Windows 11（x64） | 标准安装，含开始菜单程序组与卸载项 |
 
 目前没有原生 ARM64 构建，ARM 设备上由系统内置的 x64 仿真运行。
 
@@ -73,7 +84,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 静默安装与卸载（`/D=` 必须是最后一个参数，路径不加引号）：
 
 ```text
-PeriBattery-Setup-v1.0.1-x64.exe /S /D=C:\Program Files\PeriBattery
+PeriBattery-Setup-v1.0.2-x64.exe /S /D=C:\Program Files\PeriBattery
 "C:\Program Files\PeriBattery\uninstall.exe" /S
 ```
 
@@ -113,8 +124,9 @@ PeriBattery.exe --dump    # 输出 HID 集合与设备信息，便于排查
 
 | 文件 | 作用 |
 | --- | --- |
-| `PeriBattery-Setup-v1.0.1-x64.exe` | 安装包，Windows 10 / 11 x64 |
+| `PeriBattery-Setup-v1.0.2-x64.exe` | 安装包，Windows 10 / 11 x64 |
 | `PeriBattery.exe` | 主程序 |
+| `PeriBattery-v1.0.2-portable.zip` | 绿色便携版压缩包 |
 | `headsetcontrol.exe` | HeadsetControl 4.3.0，耳机电量补充读取 |
 | `LICENSE.txt` | GNU GPL v3.0 |
 | `THIRD_PARTY_NOTICES.txt` | 第三方组件与许可证说明 |
@@ -126,10 +138,10 @@ PeriBattery.exe --dump    # 输出 HID 集合与设备信息，便于排查
 ## 校验值
 
 ```text
-3C0FB5159C69E4ADCE0095210F5AA97148802E9DB17C1DB6677F323017A2822C  PeriBattery-Setup-v1.0.1-x64.exe
-ECE8ADC5E54833963AA61726C8596CE05D9886F93B22B76CFAC093C0D3438D27  PeriBattery.exe
+26116C7979D484718D195D8665E0F951A5D62A56719091D3D7BDFDC961D14182  PeriBattery-Setup-v1.0.2-x64.exe
+C18971C4FEB5AAFDA9E30FC4D9E58BBAC32CB3729BF3AC8CC385AC3106059FB5  PeriBattery.exe
 E371DA043710DDB8FC70AF77F2CCAD1CD03F8C6F49BA423E08764AD7A94A3C40  headsetcontrol.exe
-861ADD93B3C86396A232624648869A75D16AB2A6A0326DED028CF18444F6FD57  PeriBattery-v1.0.1-portable.zip
+57C503E43E28060C860B923E4D906880CE19B5D997C55763F8172461FCF9B9C4  PeriBattery-v1.0.2-portable.zip
 ```
 
 ## 兼容性
