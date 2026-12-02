@@ -131,8 +131,8 @@ PeriBattery.exe --dump    # 输出 HID 集合与设备信息，便于排查
 | `LICENSE.txt` | GNU GPL v3.0 |
 | `THIRD_PARTY_NOTICES.txt` | 第三方组件与许可证说明 |
 | `SHA256SUMS.txt` | 发布文件校验值 |
-| `installer/PeriBattery.nsi` | 安装包脚本（NSIS 3.x，`ARCH=x64\|arm64`） |
-| `installer/build-installer.ps1` | 一次编译两个架构的构建脚本 |
+| `installer/PeriBattery.nsi` | 安装包脚本（NSIS 3.x，`ARCH=x64`） |
+| `installer/build-installer.ps1` | 编译 x64 安装包的构建脚本 |
 | `panel.png`、`menu.png`、`widget.png` | 界面展示图 |
 
 ## 校验值
@@ -157,8 +157,8 @@ E371DA043710DDB8FC70AF77F2CCAD1CD03F8C6F49BA423E08764AD7A94A3C40  headsetcontrol
 安装包使用 NSIS 3.x（Unicode、MUI2，简体中文 + 英文界面）构建，脚本位于 `installer/`：
 
 ```text
-installer\PeriBattery.nsi   # 安装包脚本；-DARCH=x64 / -DARCH=arm64 决定产物
-installer\build-installer.ps1      # 一次编译两个架构，输出到 installer\dist
+installer\PeriBattery.nsi   # 安装包脚本；-DARCH=x64
+installer\build-installer.ps1      # 编译 x64 安装包，输出到 installer\dist
 ```
 
 ```powershell
