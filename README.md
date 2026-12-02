@@ -70,7 +70,6 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 | --- | --- | --- |
 | `PeriBattery-Setup-v1.0.2-x64.exe` | Windows 10 / Windows 11（x64） | 标准安装，含开始菜单程序组与卸载项 |
 
-目前没有原生 ARM64 构建，ARM 设备上由系统内置的 x64 仿真运行。
 
 安装程序会完成四件事：
 
@@ -147,7 +146,6 @@ E371DA043710DDB8FC70AF77F2CCAD1CD03F8C6F49BA423E08764AD7A94A3C40  headsetcontrol
 ## 兼容性
 
 - Windows 10 / Windows 11，x64：原生运行
-- Windows 11 on ARM（ARM64）：安装 x64 版，通过系统 x64 仿真运行
 - 任务栏小组件按主显示器任务栏定位，支持 100%–200% DPI
 - 设置保存在 `HKCU\Software\PeriBattery`
 - 不修改设备固件、不安装驱动、不写入外设
