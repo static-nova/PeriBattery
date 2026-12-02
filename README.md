@@ -62,24 +62,21 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 - 首个公开版本：托盘面板、任务栏电量小组件、设备管理、刷新间隔与低电量提醒、开机自启。
 
-## 安装版（推荐）
+## 安装说明与教程
 
-安装包为 x64 版本：
+### 安装步骤
 
-| 安装包 | 适用系统 | 说明 |
-| --- | --- | --- |
-| `PeriBattery-Setup-v1.0.2-x64.exe` | Windows 10 / Windows 11（x64） | 标准安装，含开始菜单程序组与卸载项 |
+1. **下载**：从 [Releases](https://github.com/static-nova/PeriBattery/releases) 下载 `PeriBattery-Setup-v1.0.2-x64.exe`（适用于 Windows 10 / Windows 11 x64）。
+2. **运行安装包**：双击运行。安装包未做代码签名，如遇 Windows SmartScreen，请选择“更多信息 → 仍要运行”；写入 Program Files 需要管理员权限。
+3. **完成向导**：按提示完成安装。安装程序会自动放入主程序 `PeriBattery.exe`、`headsetcontrol.exe` 与许可证文件，在开始菜单创建 `PeriBattery` 程序组（含卸载入口，桌面快捷方式可选），并写入卸载项；安装前会自动结束正在运行的 `PeriBattery.exe`。
 
-安装程序会完成四件事：
+### 卸载
 
-1. 放入主程序 `PeriBattery.exe`、`headsetcontrol.exe` 与许可证文件。
-2. 在开始菜单创建 `PeriBattery` 程序组（含卸载入口），桌面快捷方式可选。
-3. 写入卸载项 `HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\PeriBattery`，可在“设置 → 应用”里卸载。
-4. 安装和卸载前自动结束正在运行的 `PeriBattery.exe`。
+在“设置 → 应用”中找到 PeriBattery 卸载，或运行安装目录下的 `uninstall.exe`（卸载项位于 `HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\PeriBattery`）。卸载前会自动结束正在运行的程序。
 
-安装包未做代码签名。首次运行如遇 Windows SmartScreen，请选择“更多信息 → 仍要运行”。写入 Program Files 需要管理员权限。
+### 静默安装与卸载（高级）
 
-静默安装与卸载（`/D=` 必须是最后一个参数，路径不加引号）：
+`/D=` 必须是最后一个参数，路径不加引号：
 
 ```text
 PeriBattery-Setup-v1.0.2-x64.exe /S /D=C:\Program Files\PeriBattery
