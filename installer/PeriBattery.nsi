@@ -1,7 +1,6 @@
 ; =====================================================================
 ;  PeriBattery installer  (NSIS 3.x / MUI2)
 ;  Build:  makensis -DARCH=x64    PeriBattery.nsi
-;          makensis -DARCH=arm64  PeriBattery.nsi
 ; =====================================================================
 
 Unicode true
@@ -29,15 +28,9 @@ Unicode true
   !define ICONFILE "${__FILEDIR__}\app.ico"
 !endif
 
-!if "${ARCH}" == "arm64"
-  !define ARCH_FILE_TAG "arm64"
-  !define ARCH_LABEL    "ARM64"
-  !define ARCH_BUILDDESC "ARM64 · Windows 11 on ARM"
-!else
-  !define ARCH_FILE_TAG "x64"
-  !define ARCH_LABEL    "x64"
-  !define ARCH_BUILDDESC "x64 · Windows 10/11 64 位"
-!endif
+!define ARCH_FILE_TAG "x64"
+!define ARCH_LABEL    "x64"
+!define ARCH_BUILDDESC "x64 · Windows 10/11 64 位"
 
 !define PRODUCT_NAME      "PeriBattery"
 !define PRODUCT_SHORT     "PeriBattery"
@@ -107,13 +100,8 @@ ManifestDPIAware true
 ; ----------------------------------------------------------------- texts
 LangString WEL_TITLE    ${LANG_SIMPCHINESE} "欢迎安装 ${PRODUCT_NAME} ${VERSION}"
 LangString WEL_TITLE    ${LANG_ENGLISH}     "Welcome to ${PRODUCT_NAME} ${VERSION}"
-!if "${ARCH}" == "arm64"
-  LangString WEL_TEXT   ${LANG_SIMPCHINESE} "本安装包面向搭载 Windows 11 的 ARM64 设备。$\r$\n$\r$\n安装内容：PeriBattery 主程序、HeadsetControl 组件、许可证与第三方声明。$\r$\n$\r$\n说明：程序目前没有原生 ARM64 构建，这里安装的是 x64 版本，在 Windows 11 on ARM 上通过系统内置的 x64 仿真运行。$\r$\n$\r$\n将创建开始菜单快捷方式与卸载项，桌面快捷方式可选。"
-  LangString WEL_TEXT   ${LANG_ENGLISH}     "This package targets ARM64 devices running Windows 11.$\r$\n$\r$\nIt installs the PeriBattery application, the HeadsetControl component, the license and third-party notices.$\r$\n$\r$\nNote: no native ARM64 build exists yet, so the x64 build is installed and runs through the x64 emulation built into Windows 11 on ARM.$\r$\n$\r$\nA Start menu shortcut and an uninstall entry are created; a desktop shortcut is optional."
-!else
   LangString WEL_TEXT   ${LANG_SIMPCHINESE} "本安装包面向 Windows 10 / Windows 11 64 位（x64）系统。$\r$\n$\r$\n安装内容：PeriBattery 主程序、HeadsetControl 组件、许可证与第三方声明。$\r$\n$\r$\n将创建开始菜单快捷方式与卸载项，桌面快捷方式可选。安装包与程序均未做代码签名，首次运行时如遇 SmartScreen 提示，请选择“更多信息 → 仍要运行”。"
   LangString WEL_TEXT   ${LANG_ENGLISH}     "This package targets Windows 10 / Windows 11 64-bit (x64).$\r$\n$\r$\nIt installs the PeriBattery application, the HeadsetControl component, the license and third-party notices.$\r$\n$\r$\nA Start menu shortcut and an uninstall entry are created; a desktop shortcut is optional. Neither the setup nor the application is code-signed; if SmartScreen appears on first run, choose More info > Run anyway."
-!endif
 LangString LIC_ACCEPT  ${LANG_SIMPCHINESE} "我接受许可证协议中的条款(&A)"
 LangString LIC_ACCEPT  ${LANG_ENGLISH}     "I &accept the terms in the License Agreement"
 LangString DIR_TEXT    ${LANG_SIMPCHINESE} "选择 ${PRODUCT_NAME} 的安装位置。写入 Program Files 需要管理员权限。"
@@ -136,8 +124,6 @@ LangString LNK_UNINST  ${LANG_ENGLISH}     "Uninstall ${PRODUCT_SHORT}"
 
 LangString MSG_NOT64   ${LANG_SIMPCHINESE} "${PRODUCT_NAME} 需要 64 位 Windows。"
 LangString MSG_NOT64   ${LANG_ENGLISH}     "${PRODUCT_NAME} requires 64-bit Windows."
-LangString MSG_NOTARM  ${LANG_SIMPCHINESE} "当前系统不是 ARM64。$\r$\n$\r$\n这个安装包是为 Windows 11 on ARM 准备的，安装的文件与 x64 版完全相同。$\r$\n$\r$\n是否继续安装？"
-LangString MSG_NOTARM  ${LANG_ENGLISH}     "This system is not ARM64.$\r$\n$\r$\nThis package targets Windows 11 on ARM; it installs exactly the same files as the x64 package.$\r$\n$\r$\nContinue anyway?"
 LangString MSG_UNINST  ${LANG_SIMPCHINESE} "确定要卸载 ${PRODUCT_NAME} 及其组件吗？"
 LangString MSG_UNINST  ${LANG_ENGLISH}     "Remove ${PRODUCT_NAME} and its components?"
 
@@ -147,13 +133,6 @@ Function .onInit
     MessageBox MB_OK|MB_ICONSTOP "$(MSG_NOT64)"
     Abort
   ${EndIf}
-!if "${ARCH}" == "arm64"
-  ${IfNot} ${IsNativeARM64}
-    MessageBox MB_YESNO|MB_ICONINFORMATION "$(MSG_NOTARM)" /SD IDYES IDYES wbzh_continue
-    Abort
-    wbzh_continue:
-  ${EndIf}
-!endif
 FunctionEnd
 
 Function un.onInit
