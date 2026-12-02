@@ -70,7 +70,6 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 | --- | --- | --- |
 | `PeriBattery-Setup-v1.0.2-x64.exe` | Windows 10 / Windows 11（x64） | 标准安装，含开始菜单程序组与卸载项 |
 
-
 安装程序会完成四件事：
 
 1. 放入主程序 `PeriBattery.exe`、`headsetcontrol.exe` 与许可证文件。
@@ -118,52 +117,6 @@ PeriBattery.exe --dump    # 输出 HID 集合与设备信息，便于排查
 - Xbox / DualSense / DualShock 手柄
 - 标准 HID 电池、Windows 蓝牙电量
 - HeadsetControl 支持的耳机
-
-## 文件说明
-
-| 文件 | 作用 |
-| --- | --- |
-| `PeriBattery-Setup-v1.0.2-x64.exe` | 安装包，Windows 10 / 11 x64 |
-| `PeriBattery.exe` | 主程序 |
-| `PeriBattery-v1.0.2-portable.zip` | 绿色便携版压缩包 |
-| `headsetcontrol.exe` | HeadsetControl 4.3.0，耳机电量补充读取 |
-| `LICENSE.txt` | GNU GPL v3.0 |
-| `THIRD_PARTY_NOTICES.txt` | 第三方组件与许可证说明 |
-| `SHA256SUMS.txt` | 发布文件校验值 |
-| `installer/PeriBattery.nsi` | 安装包脚本（NSIS 3.x，`ARCH=x64`） |
-| `installer/build-installer.ps1` | 编译 x64 安装包的构建脚本 |
-| `panel.png`、`menu.png`、`widget.png` | 界面展示图 |
-
-## 校验值
-
-```text
-26116C7979D484718D195D8665E0F951A5D62A56719091D3D7BDFDC961D14182  PeriBattery-Setup-v1.0.2-x64.exe
-C18971C4FEB5AAFDA9E30FC4D9E58BBAC32CB3729BF3AC8CC385AC3106059FB5  PeriBattery.exe
-E371DA043710DDB8FC70AF77F2CCAD1CD03F8C6F49BA423E08764AD7A94A3C40  headsetcontrol.exe
-57C503E43E28060C860B923E4D906880CE19B5D997C55763F8172461FCF9B9C4  PeriBattery-v1.0.2-portable.zip
-```
-
-## 兼容性
-
-- Windows 10 / Windows 11，x64：原生运行
-- 任务栏小组件按主显示器任务栏定位，支持 100%–200% DPI
-- 设置保存在 `HKCU\Software\PeriBattery`
-- 不修改设备固件、不安装驱动、不写入外设
-
-## 安装包构建
-
-安装包使用 NSIS 3.x（Unicode、MUI2，简体中文 + 英文界面）构建，脚本位于 `installer/`：
-
-```text
-installer\PeriBattery.nsi   # 安装包脚本；-DARCH=x64
-installer\build-installer.ps1      # 编译 x64 安装包，输出到 installer\dist
-```
-
-```powershell
-pwsh -File installer\build-installer.ps1 -Makensis 'C:\tools\nsis-3.11\makensis.exe'
-```
-
-安装包内的文件清单：`PeriBattery.exe`、`headsetcontrol.exe`、`LICENSE.txt`、`THIRD_PARTY_NOTICES.txt`、`uninstall.exe`。
 
 ## 许可证
 
