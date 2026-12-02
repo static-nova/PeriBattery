@@ -53,12 +53,11 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 ## 安装版（推荐）
 
-提供两个安装包，安装流程相同，装入的是同一套 x64 程序：
+安装包为 x64 版本：
 
 | 安装包 | 适用系统 | 说明 |
 | --- | --- | --- |
 | `PeriBattery-Setup-v1.0.1-x64.exe` | Windows 10 / Windows 11（x64） | 标准安装，含开始菜单程序组与卸载项 |
-| `PeriBattery-Setup-v1.0.1-arm64.exe` | Windows 11 on ARM（ARM64） | 同样的安装流程，面向 ARM64 设备 |
 
 目前没有原生 ARM64 构建，ARM 设备上由系统内置的 x64 仿真运行。
 
@@ -115,7 +114,6 @@ PeriBattery.exe --dump    # 输出 HID 集合与设备信息，便于排查
 | 文件 | 作用 |
 | --- | --- |
 | `PeriBattery-Setup-v1.0.1-x64.exe` | 安装包，Windows 10 / 11 x64 |
-| `PeriBattery-Setup-v1.0.1-arm64.exe` | 安装包，Windows 11 on ARM（ARM64） |
 | `PeriBattery.exe` | 主程序 |
 | `headsetcontrol.exe` | HeadsetControl 4.3.0，耳机电量补充读取 |
 | `LICENSE.txt` | GNU GPL v3.0 |
@@ -129,7 +127,6 @@ PeriBattery.exe --dump    # 输出 HID 集合与设备信息，便于排查
 
 ```text
 3C0FB5159C69E4ADCE0095210F5AA97148802E9DB17C1DB6677F323017A2822C  PeriBattery-Setup-v1.0.1-x64.exe
-6E20CEA239DD9528241040D20886F4CE7EC989756A2C7E67907013EDEFA5D39D  PeriBattery-Setup-v1.0.1-arm64.exe
 ECE8ADC5E54833963AA61726C8596CE05D9886F93B22B76CFAC093C0D3438D27  PeriBattery.exe
 E371DA043710DDB8FC70AF77F2CCAD1CD03F8C6F49BA423E08764AD7A94A3C40  headsetcontrol.exe
 861ADD93B3C86396A232624648869A75D16AB2A6A0326DED028CF18444F6FD57  PeriBattery-v1.0.1-portable.zip
@@ -138,7 +135,7 @@ E371DA043710DDB8FC70AF77F2CCAD1CD03F8C6F49BA423E08764AD7A94A3C40  headsetcontrol
 ## 兼容性
 
 - Windows 10 / Windows 11，x64：原生运行
-- Windows 11 on ARM（ARM64）：通过系统 x64 仿真运行，`-arm64` 与 `-x64` 安装包内容相同
+- Windows 11 on ARM（ARM64）：安装 x64 版，通过系统 x64 仿真运行
 - 任务栏小组件按主显示器任务栏定位，支持 100%–200% DPI
 - 设置保存在 `HKCU\Software\PeriBattery`
 - 不修改设备固件、不安装驱动、不写入外设
