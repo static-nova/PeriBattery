@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  构建 PeriBattery 的两个安装包（x64 / arm64）。
+  构建 PeriBattery 的 x64 安装包。
 
 .DESCRIPTION
   使用 NSIS 3.x 编译 installer\PeriBattery.nsi，输出到 installer\dist。
@@ -16,7 +16,7 @@ param(
     [string]$Makensis,
     [string]$StageDir,
     [string]$Version = '1.0.0',
-    [string[]]$Arch = @('x64', 'arm64'),
+    [string[]]$Arch = @('x64'),
     [switch]$SkipHash
 )
 
