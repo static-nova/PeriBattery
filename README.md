@@ -6,7 +6,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 <p align="center">
   <img src="panel.png" width="300" alt="Fluent 托盘面板">
-  <img src="menu.png" width="300" alt="设备管理菜单">
+  <img src="settings.png" width="300" alt="偏好设置">
 </p>
 
 <p align="center">
