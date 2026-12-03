@@ -22,10 +22,27 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 - **设备管理**：查看每台设备的名称、连接方式、接收器与电量状态，可隐藏休眠或离线设备，保持列表清爽。
 - **刷新与提醒**：刷新间隔 10 / 30 / 60 / 120 秒可选；低电量提醒阈值 10% / 15% / 20% / 25%，也可关闭。
 - **开机自启**：随 Windows 登录启动，后台驻留托盘。
+- **偏好设置**：外观主题（深色 Carbon / 浅色 Ceramic / 跟随系统）、采集频率与提醒策略、随 Windows 登录自启集中在一页；支持实时任务栏预览与透明任务栏自适应背板。
+- **设备详情**：设备按活跃供电 / 休眠与待机分组，卡片显示协议编号、连接通道与采集状态，支持上移优先、任务栏隐藏、立即重采。
 - **纯本地运行**：不联网、不上传设备信息、无遥测。
 
 ## 更新记录
 
+### v1.1.0
+
+界面
+
+- 新增 **偏好设置**：分「外观主题与任务栏组件」「采集频率与提醒策略」「随 Windows 登录自启」三块，集中管理外观与告警。
+- 新增 **界面主题**：深色 Carbon、浅色 Ceramic、跟随系统。
+- 新增 **实时任务栏预览** 与 **透明任务栏自适应背板**（通透细边框，默认适配系统任务栏）。
+- 设备列表按 **活跃供电 / 休眠与待机** 分组，标题显示「N 台活跃 · N 台休眠/待机」。
+- 设备卡片新增详情：协议编号、连接通道、采集状态（HID 电量直读正常、充电接入中、低于提醒阈值、未能读取 HID/HeadsetControl 报文、设备处于省电休眠、已从任务栏小组件隐藏、当前未连接）。
+- 电量状态细分：电量充足、常规续航、建议充电、满电状态、读取异常、低功耗休眠。
+- 每台设备支持 **上移优先**、**任务栏隐藏 / 恢复显示**、**立即重采**；设备列表支持滚轮翻页。
+
+安装包
+
+- 安装包版本号同步为 1.1.0，安装流程与卸载方式保持不变；本次只提供 x64 安装包。
 ### v1.0.2
 
 设备状态
@@ -66,7 +83,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 ### 安装步骤
 
-1. **下载**：从 [Releases](https://github.com/static-nova/PeriBattery/releases) 下载 `PeriBattery-Setup-v1.0.2-x64.exe`（适用于 Windows 10 / Windows 11 x64）。
+1. **下载**：从 [Releases](https://github.com/static-nova/PeriBattery/releases) 下载 `PeriBattery-Setup-v1.1.0-x64.exe`（适用于 Windows 10 / Windows 11 x64）。
 2. **运行安装包**：双击运行。安装包未做代码签名，如遇 Windows SmartScreen，请选择“更多信息 → 仍要运行”；写入 Program Files 需要管理员权限。
 3. **完成向导**：按提示完成安装。安装程序会自动放入主程序 `PeriBattery.exe`、`headsetcontrol.exe` 与许可证文件，在开始菜单创建 `PeriBattery` 程序组（含卸载入口，桌面快捷方式可选），并写入卸载项；安装前会自动结束正在运行的 `PeriBattery.exe`。
 
@@ -79,7 +96,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 `/D=` 必须是最后一个参数，路径不加引号：
 
 ```text
-PeriBattery-Setup-v1.0.2-x64.exe /S /D=C:\Program Files\PeriBattery
+PeriBattery-Setup-v1.1.0-x64.exe /S /D=C:\Program Files\PeriBattery
 "C:\Program Files\PeriBattery\uninstall.exe" /S
 ```
 
