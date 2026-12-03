@@ -85,7 +85,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 1. **下载**：从 [Releases](https://github.com/static-nova/PeriBattery/releases) 下载 `PeriBattery-Setup-v1.1.0-x64.exe`（适用于 Windows 10 / Windows 11 x64）。
 2. **运行安装包**：双击运行。安装包未做代码签名，如遇 Windows SmartScreen，请选择“更多信息 → 仍要运行”；写入 Program Files 需要管理员权限。
-3. **完成向导**：按提示完成安装。安装程序会自动放入主程序 `PeriBattery.exe`、`headsetcontrol.exe` 与许可证文件，在开始菜单创建 `PeriBattery` 程序组（含卸载入口，桌面快捷方式可选），并写入卸载项；安装前会自动结束正在运行的 `PeriBattery.exe`。
+3. **完成向导**：按提示完成安装。安装程序会自动放入主程序 `PeriBattery.exe` 与许可证文件，在开始菜单创建 `PeriBattery` 程序组（含卸载入口，桌面快捷方式可选），并写入卸载项；安装前会自动结束正在运行的 `PeriBattery.exe`。
 
 ### 卸载
 
@@ -104,12 +104,9 @@ PeriBattery-Setup-v1.1.0-x64.exe /S /D=C:\Program Files\PeriBattery
 
 免安装用法：
 
-1. 下载本仓库的 `PeriBattery.exe` 和 `headsetcontrol.exe`。
-2. 把两个文件放在同一个文件夹。
-3. 双击 `PeriBattery.exe`。
-4. 程序会驻留托盘；点击托盘图标打开面板，或点击任务栏小组件。
-
-`headsetcontrol.exe` 用于补充识别部分耳机；缺少它时程序仍可运行，但耳机类设备支持会减少。
+1. 下载本仓库的 `PeriBattery.exe`。
+2. 双击 `PeriBattery.exe`。
+3. 程序会驻留托盘；点击托盘图标打开面板，或点击任务栏小组件。
 
 便携版不需要安装，也不需要 .NET 运行时。首次运行如遇 Windows SmartScreen，请选择“更多信息 → 仍要运行”（二进制未做代码签名）。
 
