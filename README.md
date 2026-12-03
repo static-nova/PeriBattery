@@ -28,6 +28,26 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 ## 更新记录
 
+### v1.1.2
+
+**续航估算**
+
+- 设备详情新增 **预计续航**：按功耗模型和实际放电采样推算，直接给出「约 N 小时 / 约 N 分钟」的可用时长。
+- 新增 **功耗模型** 字段：样本不足时显示「学习中 (已采 N%)」，正在采样时显示「采样中」，不拿没把握的数字充数。
+
+**充电场景**
+
+- 充电中显示「充电中 · 历史均值」，沿用历史放电曲线继续估算续航。
+- 充电时自动「充电中 · 暂停放电采样」：暂停放电采样，避免充电电流把功耗模型带偏。
+
+**状态与排序**
+
+- 取消原来「电量充足 / 常规续航」这类粗粒度状态，改为续航数值配合 满电状态 / 建议充电 / 电量偏低提示来表达。
+- 设备排序菜单新增「建议充电」「采样中」的置顶 / 置底项，需要盯的设备可以手工排到前面。
+
+**安装包**
+
+- 安装包版本号同步为 1.1.2，安装内容、安装流程与卸载方式保持不变。
 ### v1.1.1
 
 **在线更新**
@@ -101,7 +121,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 ### 安装步骤
 
-1. **下载**：从 [Releases](https://github.com/static-nova/PeriBattery/releases) 下载 `PeriBattery-Setup-v1.1.1-x64.exe`（适用于 Windows 10 / Windows 11 x64）。
+1. **下载**：从 [Releases](https://github.com/static-nova/PeriBattery/releases) 下载 `PeriBattery-Setup-v1.1.2-x64.exe`（适用于 Windows 10 / Windows 11 x64）。
 2. **运行安装包**：双击运行。安装包未做代码签名，如遇 Windows SmartScreen，请选择“更多信息 → 仍要运行”；写入 Program Files 需要管理员权限。
 3. **完成向导**：按提示完成安装。安装程序会自动放入主程序 `PeriBattery.exe` 与许可证文件，在开始菜单创建 `PeriBattery` 程序组（含卸载入口，桌面快捷方式可选），并写入卸载项；安装前会自动结束正在运行的 `PeriBattery.exe`。
 
@@ -114,7 +134,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 `/D=` 必须是最后一个参数，路径不加引号：
 
 ```text
-PeriBattery-Setup-v1.1.1-x64.exe /S /D=C:\Program Files\PeriBattery
+PeriBattery-Setup-v1.1.2-x64.exe /S /D=C:\Program Files\PeriBattery
 "C:\Program Files\PeriBattery\uninstall.exe" /S
 ```
 
