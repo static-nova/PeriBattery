@@ -28,6 +28,27 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 ## 更新记录
 
+### v1.1.3
+
+**小组件样式**
+
+- 新增三种任务栏小组件样式：**极简纯数字标**、**弧形仪表盘**、**能量点阵珠**（菜单短名 纯数 / 仪表 / 点阵），与原有五种样式合计 8 种。
+- 偏好设置里的「任务栏样式 · 当前样式」会直接显示正在使用的样式。
+
+**耗电统计**
+
+- 设备详情改为「耗电速度」体系：显示 耗电速度、电池电压（V）、已统计时长、掉电 N、已统计 N，状态区分 等待掉电统计 / 统计中。
+- 充电时进入「暂停放电统计」：自动暂停统计，避免充电过程污染放电数据。
+- 续航改用「续航约」显示，并标注 高置信 / 中置信 / 初估，样本不足时不给硬结论。
+
+**排序与操作**
+
+- 排序菜单新增「续航约」的置顶 / 置底项；设备操作改为 置顶优先 / 恢复显示 / 在任务栏隐藏。
+- 列表头部改为「共 N 台无线外设」「N 台在线 · 最低 X% 预警」「N 台设备均处于休眠省电」，一眼看清整体状态。
+
+**安装包**
+
+- 安装包版本号同步为 1.1.3，安装内容、安装流程与卸载方式保持不变。
 ### v1.1.2
 
 **续航估算**
@@ -120,7 +141,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 ### 安装步骤
 
-1. **下载**：从 [Releases](https://github.com/static-nova/PeriBattery/releases) 下载 `PeriBattery-Setup-v1.1.2-x64.exe`（适用于 Windows 10 / Windows 11 x64）。
+1. **下载**：从 [Releases](https://github.com/static-nova/PeriBattery/releases) 下载 `PeriBattery-Setup-v1.1.3-x64.exe`（适用于 Windows 10 / Windows 11 x64）。
 2. **运行安装包**：双击运行。安装包未做代码签名，如遇 Windows SmartScreen，请选择“更多信息 → 仍要运行”；写入 Program Files 需要管理员权限。
 3. **完成向导**：按提示完成安装。安装程序会自动放入主程序 `PeriBattery.exe` 与许可证文件，在开始菜单创建 `PeriBattery` 程序组（含卸载入口，桌面快捷方式可选），并写入卸载项；安装前会自动结束正在运行的 `PeriBattery.exe`。
 
@@ -133,7 +154,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 `/D=` 必须是最后一个参数，路径不加引号：
 
 ```text
-PeriBattery-Setup-v1.1.2-x64.exe /S /D=C:\Program Files\PeriBattery
+PeriBattery-Setup-v1.1.3-x64.exe /S /D=C:\Program Files\PeriBattery
 "C:\Program Files\PeriBattery\uninstall.exe" /S
 ```
 
