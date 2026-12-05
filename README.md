@@ -27,6 +27,7 @@ PeriBattery 是一款 Windows 无线外设电量管理工具：常驻系统托�
 - **开机自启**：随 Windows 登录启动，静默驻留托盘。
 - **在线更新**：检查 GitHub Releases，已是最新版时提示「已是 GitHub 最新版本」，发现新版可下载、校验并替换重启。
 - **纯本地运行**：不联网上传设备信息，无遥测。
+
 ## 安装说明与教程
 
 ### 安装步骤
@@ -45,6 +46,7 @@ PeriBattery 是一款 Windows 无线外设电量管理工具：常驻系统托�
 PeriBattery_Setup_v1.1.5.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR="C:\Program Files\PeriBattery"
 unins000.exe /VERYSILENT
 ```
+
 ## 命令行
 
 ```text
@@ -68,7 +70,3 @@ PeriBattery.exe --dump    # 输出 HID 集合与设备信息，便于排查
 
 本项目遵循 GNU General Public License v3.0，详见 `LICENSE.txt`。  
 第三方组件许可见 `THIRD_PARTY_NOTICES.txt`。
-
-
-
-
