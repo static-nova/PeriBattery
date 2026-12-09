@@ -32,7 +32,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 
 ### 安装步骤
 
-1. **下载**：从 [Releases](https://github.com/static-nova/PeriBattery/releases) 下载 `PeriBattery_Setup_v1.1.5.exe`（Windows 10 / 11 x64）。
+1. **下载**：从 [Releases](https://github.com/static-nova/PeriBattery/releases) 下载 `PeriBattery_Setup_v1.1.6.exe`（Windows 10 / 11 x64）。
 2. **运行安装包**：双击运行；安装包未做代码签名，如遇 SmartScreen 请选择「更多信息 → 仍要运行」。
 3. **完成安装**：安装到 Program Files，创建开始菜单与卸载项，安装前会自动结束正在运行的 `PeriBattery.exe`。
 
@@ -43,7 +43,7 @@ PeriBattery 是一款专为 Windows 打造的无线外设电量管理工具。�
 ### 静默安装与卸载（高级）
 
 ```text
-PeriBattery_Setup_v1.1.5.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR="C:\Program Files\PeriBattery"
+PeriBattery_Setup_v1.1.6.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /DIR="C:\Program Files\PeriBattery"
 unins000.exe /VERYSILENT
 ```
 
